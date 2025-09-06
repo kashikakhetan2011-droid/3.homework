@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+</head>
+<body>
+    <h1>Table</h1>
+    <table border="2" bgcolor="pink">
+        <tr>
+            <th>Name </th>
+            <th>Grade</th>
+            <th> color </th>
+        </tr>
+        <tr>
+            <td> Kashika </td>
+            <td> Grade 10</td>
+            <td> Pink </td>
+        </tr>
+        <tr>
+            <td> Reyansh </td>
+            <td> Grade 7</td>
+            <td> Green</td>
+        </tr>
+    </table>
+    <h1> Lists </h1>
+    <ol>
+        <li>Pink</li>
+        <li> Purple</li>
+        <li>Black</li>
+    </ol>
+    <ul>
+        <li>Kashika</li>
+        <li> Poort lyceum</li>
+        <li>High school</li>
+    </ul>
+    <dl>
+        <dt>School</dt>
+        <dd> Six_Crule_Hours_Of_Our_Lives </dd>
+    </dl>
+    <h1> hyperlinks </h1>
+    <a href="https://leerling.somtoday.nl/rooster">school schedule</a>
+</body>
+</html>
